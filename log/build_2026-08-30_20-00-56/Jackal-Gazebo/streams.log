@@ -1,0 +1,97 @@
+[0.017s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Gazebo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo
+[2.785s] CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+[2.785s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[2.785s]   CMake.
+[2.785s] 
+[2.786s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[2.786s]   to tell CMake that the project requires at least <min> but has been updated
+[2.786s]   to work with policies introduced by <max> or earlier.
+[2.786s] This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+[2.786s] to suppress it.
+[2.786s] 
+[3.208s] -- The C compiler identification is AppleClang 21.0.0.21000101
+[4.610s] -- The CXX compiler identification is AppleClang 21.0.0.21000101
+[4.647s] -- Detecting C compiler ABI info
+[5.306s] -- Detecting C compiler ABI info - done
+[5.317s] -- Check for working C compiler: /usr/bin/cc - skipped
+[5.317s] -- Detecting C compile features
+[5.318s] -- Detecting C compile features - done
+[5.326s] -- Detecting CXX compiler ABI info
+[5.495s] -- Detecting CXX compiler ABI info - done
+[5.507s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.507s] -- Detecting CXX compile features
+[5.507s] -- Detecting CXX compile features - done
+[5.559s] -- Found ament_cmake: 2.5.6 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ament_cmake/cmake)
+[5.724s] -- Found Python3: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/python3 (found version "3.12.14") found components: Interpreter
+[5.779s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[6.155s] -- Found ros_gz_sim: 1.0.22 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ros_gz_sim/cmake)
+[6.373s] -- Found rosidl_generator_c: 4.6.7 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/rosidl_generator_c/cmake)
+[6.440s] -- Found rosidl_generator_cpp: 4.6.7 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/rosidl_generator_cpp/cmake)
+[6.496s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.549s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.743s] -- Found rmw_implementation_cmake: 7.3.3 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/rmw_implementation_cmake/cmake)
+[6.757s] -- Found rmw_fastrtps_cpp: 8.4.3 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/rmw_fastrtps_cpp/cmake)
+[8.186s] -- Found OpenSSL: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/lib/libcrypto.dylib (found version "3.6.4")
+[8.302s] -- Found FastRTPS: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/include (Required is at least version "2.13")
+[8.368s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[8.885s] -- Found ros_gz_bridge: 1.0.22 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ros_gz_bridge/cmake)
+[8.990s] -- Looking for gz-msgs10 -- found version 10.3.2
+[9.013s] -- Searching for dependencies of gz-msgs10
+[9.126s] -- Found ZLIB: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/lib/libz.dylib (found version "1.3.2")
+[9.143s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[9.317s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[9.318s] -- Found Threads: TRUE
+[9.369s] -- Looking for gz-utils2 -- found version 2.2.1
+[9.369s] -- Searching for dependencies of gz-utils2
+[9.383s] -- Looking for gz-math7 -- found version 7.5.2
+[9.383s] -- Searching for dependencies of gz-math7
+[9.384s] -- Looking for gz-utils2 -- found version 2.2.1
+[9.411s] -- Checking for module 'tinyxml2'
+[9.539s] --   Found tinyxml2, version 11.0.0
+[9.939s] -- Looking for dlfcn.h - found
+[9.941s] -- Looking for libdl - found
+[9.942s] -- Found DL: TRUE
+[9.993s] -- Looking for gz-transport13 -- found version 13.5.0
+[9.993s] -- Searching for dependencies of gz-transport13
+[10.091s] -- Found UUID: TRUE
+[10.092s] -- Looking for gz-utils2 -- found version 2.2.1
+[10.092s] -- Searching for dependencies of gz-utils2
+[10.092s] -- Searching for <gz-utils2> component [cli]
+[10.107s] -- Looking for gz-utils2-cli -- found version 2.2.1
+[10.107s] -- Searching for dependencies of gz-utils2-cli
+[10.124s] -- Looking for gz-msgs10 -- found version 10.3.2
+[10.479s] -- Found ament_lint_auto: 0.17.5 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ament_lint_auto/cmake)
+[10.527s] WARNING: Package name "Jackal-Gazebo" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[10.723s] -- Added test 'lint_cmake' to check CMake code style
+[10.726s] -- Added test 'xmllint' to check XML markup files
+[10.729s] -- Configuring done (7.9s)
+[10.777s] -- Generating done (0.0s)
+[10.777s] CMake Warning (unused-cli):
+[10.777s]   Manually-specified variables were not used by the project:
+[10.777s] 
+[10.777s]     CMAKE_EXPORT_COMPILE_COMMANDS
+[10.777s] 
+[10.777s] 
+[10.929s] -- Build files have been written to: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo
+[10.934s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Gazebo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo
+[10.936s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo -- -j12 -l12
+[11.008s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo -- -j12 -l12
+[11.009s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo
+[11.022s] -- Install configuration: ""
+[11.022s] -- Execute custom install script
+[11.023s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/ament_index/resource_index/package_run_dependencies/Jackal-Gazebo
+[11.034s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/ament_index/resource_index/parent_prefix_path/Jackal-Gazebo
+[11.046s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/environment/ament_prefix_path.sh
+[11.057s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/environment/ament_prefix_path.dsv
+[11.068s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/environment/path.sh
+[11.079s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/environment/path.dsv
+[11.089s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/local_setup.bash
+[11.100s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/local_setup.sh
+[11.110s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/local_setup.zsh
+[11.121s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/local_setup.dsv
+[11.132s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.dsv
+[11.143s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/ament_index/resource_index/packages/Jackal-Gazebo
+[11.155s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/cmake/Jackal-GazeboConfig.cmake
+[11.166s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/cmake/Jackal-GazeboConfig-version.cmake
+[11.177s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.xml
+[11.189s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo

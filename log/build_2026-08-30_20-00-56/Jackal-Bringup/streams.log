@@ -1,0 +1,61 @@
+[0.020s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Bringup -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup
+[2.792s] CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+[2.792s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[2.792s]   CMake.
+[2.792s] 
+[2.792s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[2.792s]   to tell CMake that the project requires at least <min> but has been updated
+[2.792s]   to work with policies introduced by <max> or earlier.
+[2.792s] This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+[2.792s] to suppress it.
+[2.792s] 
+[3.214s] -- The C compiler identification is AppleClang 21.0.0.21000101
+[4.616s] -- The CXX compiler identification is AppleClang 21.0.0.21000101
+[4.653s] -- Detecting C compiler ABI info
+[5.312s] -- Detecting C compiler ABI info - done
+[5.323s] -- Check for working C compiler: /usr/bin/cc - skipped
+[5.323s] -- Detecting C compile features
+[5.324s] -- Detecting C compile features - done
+[5.332s] -- Detecting CXX compiler ABI info
+[5.501s] -- Detecting CXX compiler ABI info - done
+[5.513s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.513s] -- Detecting CXX compile features
+[5.513s] -- Detecting CXX compile features - done
+[5.565s] -- Found ament_cmake: 2.5.6 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ament_cmake/cmake)
+[5.730s] -- Found Python3: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/python3 (found version "3.12.14") found components: Interpreter
+[5.785s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[6.155s] -- Found ament_lint_auto: 0.17.5 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ament_lint_auto/cmake)
+[6.198s] WARNING: Package name "Jackal-Bringup" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[6.381s] -- Added test 'lint_cmake' to check CMake code style
+[6.383s] -- Added test 'xmllint' to check XML markup files
+[6.385s] -- Configuring done (3.6s)
+[6.397s] -- Generating done (0.0s)
+[6.397s] CMake Warning (unused-cli):
+[6.397s]   Manually-specified variables were not used by the project:
+[6.397s] 
+[6.397s]     CMAKE_EXPORT_COMPILE_COMMANDS
+[6.397s] 
+[6.397s] 
+[6.400s] -- Build files have been written to: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup
+[6.402s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Bringup -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup
+[6.404s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup -- -j12 -l12
+[6.460s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup -- -j12 -l12
+[6.474s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup
+[6.484s] -- Install configuration: ""
+[6.484s] -- Execute custom install script
+[6.484s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/ament_index/resource_index/package_run_dependencies/Jackal-Bringup
+[6.496s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/ament_index/resource_index/parent_prefix_path/Jackal-Bringup
+[6.506s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/environment/ament_prefix_path.sh
+[6.516s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/environment/ament_prefix_path.dsv
+[6.525s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/environment/path.sh
+[6.535s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/environment/path.dsv
+[6.544s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/local_setup.bash
+[6.554s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/local_setup.sh
+[6.565s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/local_setup.zsh
+[6.574s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/local_setup.dsv
+[6.584s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.dsv
+[6.594s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/ament_index/resource_index/packages/Jackal-Bringup
+[6.604s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/cmake/Jackal-BringupConfig.cmake
+[6.614s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/cmake/Jackal-BringupConfig-version.cmake
+[6.625s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.xml
+[6.637s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup

@@ -1,0 +1,67 @@
+[0.015s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_generator_gz -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz
+[0.063s] -- Found ament_cmake: 2.5.6 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ament_cmake/cmake)
+[0.213s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.287s] -- Found ament_lint_auto: 0.17.5 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ament_lint_auto/cmake)
+[0.356s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.357s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.357s] -- Added test 'lint_cmake' to check CMake code style
+[0.357s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.358s] -- Added test 'xmllint' to check XML markup files
+[0.359s] -- Configuring done (0.3s)
+[0.370s] -- Generating done (0.0s)
+[0.374s] -- Build files have been written to: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz
+[0.376s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_generator_gz -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz
+[0.377s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz -- -j12 -l12
+[0.466s] Built target ament_cmake_python_symlink_clearpath_generator_gz
+[0.593s] running egg_info
+[0.600s] writing clearpath_generator_gz.egg-info/PKG-INFO
+[0.600s] writing dependency_links to clearpath_generator_gz.egg-info/dependency_links.txt
+[0.600s] writing top-level names to clearpath_generator_gz.egg-info/top_level.txt
+[0.631s] reading manifest file 'clearpath_generator_gz.egg-info/SOURCES.txt'
+[0.631s] writing manifest file 'clearpath_generator_gz.egg-info/SOURCES.txt'
+[0.657s] Built target ament_cmake_python_build_clearpath_generator_gz_egg
+[0.669s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz -- -j12 -l12
+[0.671s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz
+[0.682s] -- Install configuration: ""
+[0.683s] -- Execute custom install script
+[0.683s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/clearpath_generator_gz/generate_launch
+[0.683s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/clearpath_generator_gz/ptz_controller_node
+[0.683s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/clearpath_generator_gz/ptu_sim_relay_node
+[0.683s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/clearpath_generator_gz/generate_param
+[0.684s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/pythonpath.sh
+[0.684s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/pythonpath.dsv
+[0.685s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz-2.9.4-py3.12.egg-info/PKG-INFO
+[0.685s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz-2.9.4-py3.12.egg-info/SOURCES.txt
+[0.685s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz-2.9.4-py3.12.egg-info/dependency_links.txt
+[0.685s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz-2.9.4-py3.12.egg-info/top_level.txt
+[0.687s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/__init__.py
+[0.687s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/__init__.py
+[0.687s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/generate_launch
+[0.687s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/generator.py
+[0.687s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/sensors.py
+[0.688s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/nodes/ptu_sim_relay_node
+[0.688s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/nodes/ptz_controller_node
+[0.688s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/__init__.py
+[0.688s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/generate_param
+[0.688s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/generator.py
+[0.689s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/sensors.py
+[0.689s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/ament_index/resource_index/package_run_dependencies/clearpath_generator_gz
+[0.689s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/ament_index/resource_index/parent_prefix_path/clearpath_generator_gz
+[0.689s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/ament_prefix_path.sh
+[0.689s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/ament_prefix_path.dsv
+[0.690s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/path.sh
+[0.690s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/path.dsv
+[0.690s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/local_setup.bash
+[0.690s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/local_setup.sh
+[0.691s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/local_setup.zsh
+[0.691s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/local_setup.dsv
+[0.691s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.dsv
+[0.703s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/ament_index/resource_index/packages/clearpath_generator_gz
+[0.703s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/cmake/clearpath_generator_gzConfig.cmake
+[0.704s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/cmake/clearpath_generator_gzConfig-version.cmake
+[0.704s] -- Up-to-date symlink: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.xml
+[0.725s] Listing '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz'...
+[0.725s] Listing '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch'...
+[0.726s] Listing '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/nodes'...
+[0.726s] Listing '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param'...
+[0.730s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz

@@ -1,0 +1,14 @@
+[workspace]
+authors = ["tarunja1ks <tarunjaiks@gmail.com>"]
+channels = ["conda-forge","https://prefix.dev/robostack-jazzy"]
+name = "Jackal-T"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+ros-jazzy-desktop = ">=0.11.0,<0.12"
+ros-jazzy-ros-gz = ">=1.0.22,<2"
+colcon-common-extensions = ">=0.3.0,<0.4"
+setuptools = ">=84.0.0,<85"

@@ -1,0 +1,519 @@
+[0.473s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/colcon', 'build', '--symlink-install', '--cmake-args', '-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'][0m
+[0.473s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x103dec6b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x103dec320>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x103dec320>>)[0m
+[0.823s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.823s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.823s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.823s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.823s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.823s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.823s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T'
+[0.823s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.823s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.823s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.823s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.823s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.823s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.823s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.823s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.823s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.855s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Bringup) by extension 'ignore'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Bringup) by extension 'ignore_ament_install'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Bringup) by extensions ['colcon_pkg']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Bringup) by extension 'colcon_pkg'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Bringup) by extensions ['colcon_meta']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Bringup) by extension 'colcon_meta'
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Bringup) by extensions ['ros']
+[0.856s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Bringup) by extension 'ros'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/Jackal-Bringup' with type 'ros.ament_cmake' and name 'Jackal-Bringup'[0m
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Gazebo) by extension 'ignore'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Gazebo) by extension 'ignore_ament_install'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Gazebo) by extensions ['colcon_pkg']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Gazebo) by extension 'colcon_pkg'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Gazebo) by extensions ['colcon_meta']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Gazebo) by extension 'colcon_meta'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Gazebo) by extensions ['ros']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/Jackal-Gazebo) by extension 'ros'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/Jackal-Gazebo' with type 'ros.ament_cmake' and name 'Jackal-Gazebo'[0m
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extension 'ignore'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extension 'ignore_ament_install'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extensions ['colcon_pkg']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extension 'colcon_pkg'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extensions ['colcon_meta']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extension 'colcon_meta'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extensions ['ros']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extension 'ros'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extensions ['cmake', 'python']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extension 'cmake'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extension 'python'
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extensions ['python_setup_py']
+[0.862s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator) by extension 'python_setup_py'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_generator_gz) by extensions ['ignore', 'ignore_ament_install']
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'ignore'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'ignore_ament_install'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_generator_gz) by extensions ['colcon_pkg']
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'colcon_pkg'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_generator_gz) by extensions ['colcon_meta']
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'colcon_meta'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_generator_gz) by extensions ['ros']
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'ros'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/clearpath_simulator/clearpath_generator_gz' with type 'ros.ament_cmake' and name 'clearpath_generator_gz'[0m
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_gz) by extensions ['ignore', 'ignore_ament_install']
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_gz) by extension 'ignore'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_gz) by extension 'ignore_ament_install'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_gz) by extensions ['colcon_pkg']
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_gz) by extension 'colcon_pkg'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_gz) by extensions ['colcon_meta']
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_gz) by extension 'colcon_meta'
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_gz) by extensions ['ros']
+[0.863s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_gz) by extension 'ros'
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/clearpath_simulator/clearpath_gz' with type 'ros.ament_cmake' and name 'clearpath_gz'[0m
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_simulator) by extension 'ignore'
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_simulator) by extension 'ignore_ament_install'
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_simulator) by extensions ['colcon_pkg']
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_simulator) by extension 'colcon_pkg'
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_simulator) by extensions ['colcon_meta']
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_simulator) by extension 'colcon_meta'
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_simulator) by extensions ['ros']
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/clearpath_simulator) by extension 'ros'
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/clearpath_simulator/clearpath_simulator' with type 'ros.ament_cmake' and name 'clearpath_simulator'[0m
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extension 'ignore'
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extension 'ignore_ament_install'
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extensions ['colcon_pkg']
+[0.864s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extension 'colcon_pkg'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extensions ['colcon_meta']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extension 'colcon_meta'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extensions ['ros']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extension 'ros'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extensions ['cmake', 'python']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extension 'cmake'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extension 'python'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extensions ['python_setup_py']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs) by extension 'python_setup_py'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extensions ['ignore', 'ignore_ament_install']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extension 'ignore'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extension 'ignore_ament_install'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extensions ['colcon_pkg']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extension 'colcon_pkg'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extensions ['colcon_meta']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extension 'colcon_meta'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extensions ['ros']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extension 'ros'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extensions ['cmake', 'python']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extension 'cmake'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extension 'python'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extensions ['python_setup_py']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/construction) by extension 'python_setup_py'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extensions ['ignore', 'ignore_ament_install']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extension 'ignore'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extension 'ignore_ament_install'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extensions ['colcon_pkg']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extension 'colcon_pkg'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extensions ['colcon_meta']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extension 'colcon_meta'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extensions ['ros']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extension 'ros'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extensions ['cmake', 'python']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extension 'cmake'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extension 'python'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extensions ['python_setup_py']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/office) by extension 'python_setup_py'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extensions ['ignore', 'ignore_ament_install']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extension 'ignore'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extension 'ignore_ament_install'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extensions ['colcon_pkg']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extension 'colcon_pkg'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extensions ['colcon_meta']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extension 'colcon_meta'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extensions ['ros']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extension 'ros'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extensions ['cmake', 'python']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extension 'cmake'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extension 'python'
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extensions ['python_setup_py']
+[0.865s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/orchard) by extension 'python_setup_py'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extensions ['ignore', 'ignore_ament_install']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extension 'ignore'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extension 'ignore_ament_install'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extensions ['colcon_pkg']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extension 'colcon_pkg'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extensions ['colcon_meta']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extension 'colcon_meta'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extensions ['ros']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extension 'ros'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extensions ['cmake', 'python']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extension 'cmake'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extension 'python'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extensions ['python_setup_py']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/pipeline) by extension 'python_setup_py'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extensions ['ignore', 'ignore_ament_install']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extension 'ignore'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extension 'ignore_ament_install'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extensions ['colcon_pkg']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extension 'colcon_pkg'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extensions ['colcon_meta']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extension 'colcon_meta'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extensions ['ros']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extension 'ros'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extensions ['cmake', 'python']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extension 'cmake'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extension 'python'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extensions ['python_setup_py']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/solar_farm) by extension 'python_setup_py'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extensions ['ignore', 'ignore_ament_install']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extension 'ignore'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extension 'ignore_ament_install'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extensions ['colcon_pkg']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extension 'colcon_pkg'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extensions ['colcon_meta']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extension 'colcon_meta'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extensions ['ros']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extension 'ros'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extensions ['cmake', 'python']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extension 'cmake'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extension 'python'
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extensions ['python_setup_py']
+[0.866s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/clearpath_simulator/docs/warehouse) by extension 'python_setup_py'
+[0.866s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.867s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.867s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.867s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.867s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Bringup' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON']'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Bringup' build argument 'cmake_target' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'Jackal-Bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup', 'merge_install': False, 'path': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Bringup', 'symlink_install': True, 'test_result_base': None}[0m
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Gazebo' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON']'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Gazebo' build argument 'cmake_target' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'Jackal-Gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'Jackal-Gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo', 'merge_install': False, 'path': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Gazebo', 'symlink_install': True, 'test_result_base': None}[0m
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_generator_gz' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON']'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_generator_gz' build argument 'cmake_target' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_generator_gz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_generator_gz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_generator_gz' build argument 'cmake_clean_first' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_generator_gz' build argument 'cmake_force_configure' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_generator_gz' build argument 'ament_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_generator_gz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_generator_gz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'clearpath_generator_gz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz', 'merge_install': False, 'path': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_generator_gz', 'symlink_install': True, 'test_result_base': None}[0m
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_gz' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON']'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_gz' build argument 'cmake_target' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_gz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_gz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_gz' build argument 'cmake_clean_first' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_gz' build argument 'cmake_force_configure' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_gz' build argument 'ament_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_gz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_gz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'clearpath_gz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz', 'merge_install': False, 'path': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_gz', 'symlink_install': True, 'test_result_base': None}[0m
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_simulator' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON']'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_simulator' build argument 'cmake_target' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_simulator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_simulator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_simulator' build argument 'cmake_clean_first' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_simulator' build argument 'cmake_force_configure' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_simulator' build argument 'ament_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_simulator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'clearpath_simulator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.900s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'clearpath_simulator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator', 'merge_install': False, 'path': '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_simulator', 'symlink_install': True, 'test_result_base': None}[0m
+[0.900s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.901s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.901s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_generator_gz' with build type 'ament_cmake'
+[0.901s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_generator_gz'
+[0.907s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.907s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.907s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.917s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Bringup' with build type 'ament_cmake'
+[0.917s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Bringup'
+[0.917s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.918s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.923s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Gazebo' with build type 'ament_cmake'
+[0.923s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Gazebo'
+[0.923s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.923s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.933s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_generator_gz -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz[0m
+[0.937s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Bringup -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup[0m
+[0.941s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Gazebo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo[0m
+[7.319s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Bringup -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup[0m
+[7.322s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup -- -j12 -l12[0m
+[7.375s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_generator_gz -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz[0m
+[7.376s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz -- -j12 -l12[0m
+[7.377s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup -- -j12 -l12[0m
+[7.391s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup[0m
+[7.554s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(Jackal-Bringup)
+[7.554s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Bringup[0m
+[7.560s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup' for CMake module files
+[7.561s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup' for CMake config files
+[7.561s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('Jackal-Bringup', 'cmake_prefix_path')
+[7.561s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/hook/cmake_prefix_path.ps1'
+[7.562s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/hook/cmake_prefix_path.dsv'
+[7.562s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/hook/cmake_prefix_path.sh'
+[7.563s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/lib'
+[7.563s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/bin'
+[7.563s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/lib/pkgconfig/Jackal-Bringup.pc'
+[7.563s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/lib/python3.12/site-packages'
+[7.563s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/bin'
+[7.563s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.ps1'
+[7.564s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.dsv'
+[7.565s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.sh'
+[7.565s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.bash'
+[7.566s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.zsh'
+[7.567s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/colcon-core/packages/Jackal-Bringup)
+[7.567s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(Jackal-Bringup)
+[7.567s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup' for CMake module files
+[7.568s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup' for CMake config files
+[7.568s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('Jackal-Bringup', 'cmake_prefix_path')
+[7.568s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/hook/cmake_prefix_path.ps1'
+[7.568s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/hook/cmake_prefix_path.dsv'
+[7.568s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/hook/cmake_prefix_path.sh'
+[7.569s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/lib'
+[7.569s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/bin'
+[7.569s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/lib/pkgconfig/Jackal-Bringup.pc'
+[7.569s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/lib/python3.12/site-packages'
+[7.569s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/bin'
+[7.569s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.ps1'
+[7.570s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.dsv'
+[7.570s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.sh'
+[7.570s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.bash'
+[7.570s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/Jackal-Bringup/package.zsh'
+[7.571s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Bringup/share/colcon-core/packages/Jackal-Bringup)
+[7.682s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz -- -j12 -l12[0m
+[7.685s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz[0m
+[8.121s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(clearpath_generator_gz)
+[8.121s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz' for CMake module files
+[8.121s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_generator_gz[0m
+[8.122s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz' for CMake config files
+[8.123s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('clearpath_generator_gz', 'cmake_prefix_path')
+[8.123s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/cmake_prefix_path.ps1'
+[8.124s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/cmake_prefix_path.dsv'
+[8.124s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/cmake_prefix_path.sh'
+[8.125s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib'
+[8.125s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/bin'
+[8.125s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/pkgconfig/clearpath_generator_gz.pc'
+[8.125s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages'
+[8.125s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('clearpath_generator_gz', 'pythonpath')
+[8.125s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/pythonpath.ps1'
+[8.125s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/pythonpath.dsv'
+[8.126s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/pythonpath.sh'
+[8.126s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/bin'
+[8.126s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.ps1'
+[8.127s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.dsv'
+[8.127s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.sh'
+[8.128s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.bash'
+[8.128s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.zsh'
+[8.128s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/colcon-core/packages/clearpath_generator_gz)
+[8.129s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(clearpath_generator_gz)
+[8.129s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz' for CMake module files
+[8.130s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz' for CMake config files
+[8.131s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('clearpath_generator_gz', 'cmake_prefix_path')
+[8.131s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/cmake_prefix_path.ps1'
+[8.132s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/cmake_prefix_path.dsv'
+[8.132s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/cmake_prefix_path.sh'
+[8.132s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib'
+[8.132s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/bin'
+[8.132s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/pkgconfig/clearpath_generator_gz.pc'
+[8.132s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages'
+[8.132s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('clearpath_generator_gz', 'pythonpath')
+[8.132s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/pythonpath.ps1'
+[8.133s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/pythonpath.dsv'
+[8.133s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/hook/pythonpath.sh'
+[8.134s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/bin'
+[8.134s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.ps1'
+[8.134s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.dsv'
+[8.135s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.sh'
+[8.135s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.bash'
+[8.136s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/clearpath_generator_gz/package.zsh'
+[8.136s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/share/colcon-core/packages/clearpath_generator_gz)
+[8.137s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_gz' with build type 'ament_cmake'
+[8.137s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_gz'
+[8.137s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.137s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[8.154s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_gz -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz[0m
+[9.345s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz' returned '0': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_gz -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz[0m
+[9.347s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz -- -j12 -l12[0m
+[9.406s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz' returned '0': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz -- -j12 -l12[0m
+[9.408s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz[0m
+[10.337s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(clearpath_gz)
+[10.337s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz' for CMake module files
+[10.337s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz' returned '0': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz[0m
+[10.338s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz' for CMake config files
+[10.338s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('clearpath_gz', 'cmake_prefix_path')
+[10.338s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/hook/cmake_prefix_path.ps1'
+[10.339s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/hook/cmake_prefix_path.dsv'
+[10.339s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/hook/cmake_prefix_path.sh'
+[10.339s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/lib'
+[10.339s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/bin'
+[10.340s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/lib/pkgconfig/clearpath_gz.pc'
+[10.340s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/lib/python3.12/site-packages'
+[10.340s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/bin'
+[10.340s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.ps1'
+[10.340s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.dsv'
+[10.340s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.sh'
+[10.341s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.bash'
+[10.341s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.zsh'
+[10.341s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/colcon-core/packages/clearpath_gz)
+[10.342s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(clearpath_gz)
+[10.342s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz' for CMake module files
+[10.342s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz' for CMake config files
+[10.342s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('clearpath_gz', 'cmake_prefix_path')
+[10.342s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/hook/cmake_prefix_path.ps1'
+[10.343s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/hook/cmake_prefix_path.dsv'
+[10.343s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/hook/cmake_prefix_path.sh'
+[10.343s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/lib'
+[10.343s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/bin'
+[10.343s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/lib/pkgconfig/clearpath_gz.pc'
+[10.343s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/lib/python3.12/site-packages'
+[10.343s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/bin'
+[10.343s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.ps1'
+[10.344s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.dsv'
+[10.344s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.sh'
+[10.344s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.bash'
+[10.345s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.zsh'
+[10.345s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/colcon-core/packages/clearpath_gz)
+[10.346s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_simulator' with build type 'ament_cmake'
+[10.346s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_simulator'
+[10.346s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.346s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[10.364s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_simulator -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator[0m
+[11.673s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator' returned '0': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_simulator -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator[0m
+[11.675s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator -- -j12 -l12[0m
+[11.736s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator' returned '0': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator -- -j12 -l12[0m
+[11.738s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator[0m
+[11.858s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/Jackal-Gazebo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo[0m
+[11.860s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo -- -j12 -l12[0m
+[11.922s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(clearpath_simulator)
+[11.922s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator' for CMake module files
+[11.922s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator' returned '0': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_simulator[0m
+[11.923s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator' for CMake config files
+[11.923s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('clearpath_simulator', 'cmake_prefix_path')
+[11.923s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/hook/cmake_prefix_path.ps1'
+[11.924s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/hook/cmake_prefix_path.dsv'
+[11.924s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/hook/cmake_prefix_path.sh'
+[11.925s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/lib'
+[11.925s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/bin'
+[11.925s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/lib/pkgconfig/clearpath_simulator.pc'
+[11.925s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/lib/python3.12/site-packages'
+[11.925s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/bin'
+[11.925s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.ps1'
+[11.926s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.dsv'
+[11.926s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.sh'
+[11.926s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.bash'
+[11.927s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.zsh'
+[11.927s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/colcon-core/packages/clearpath_simulator)
+[11.927s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(clearpath_simulator)
+[11.927s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator' for CMake module files
+[11.928s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator' for CMake config files
+[11.928s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('clearpath_simulator', 'cmake_prefix_path')
+[11.928s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/hook/cmake_prefix_path.ps1'
+[11.928s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/hook/cmake_prefix_path.dsv'
+[11.928s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/hook/cmake_prefix_path.sh'
+[11.929s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/lib'
+[11.929s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/bin'
+[11.929s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/lib/pkgconfig/clearpath_simulator.pc'
+[11.929s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/lib/python3.12/site-packages'
+[11.929s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/bin'
+[11.929s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.ps1'
+[11.929s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.dsv'
+[11.929s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.sh'
+[11.930s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.bash'
+[11.930s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/clearpath_simulator/package.zsh'
+[11.930s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_simulator/share/colcon-core/packages/clearpath_simulator)
+[11.931s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo -- -j12 -l12[0m
+[11.932s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo[0m
+[12.112s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(Jackal-Gazebo)
+[12.112s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo' for CMake module files
+[12.112s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo' returned '0': CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/Jackal-Gazebo[0m
+[12.113s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo' for CMake config files
+[12.113s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('Jackal-Gazebo', 'cmake_prefix_path')
+[12.113s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/hook/cmake_prefix_path.ps1'
+[12.114s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/hook/cmake_prefix_path.dsv'
+[12.114s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/hook/cmake_prefix_path.sh'
+[12.115s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/lib'
+[12.115s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/bin'
+[12.115s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/lib/pkgconfig/Jackal-Gazebo.pc'
+[12.115s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/lib/python3.12/site-packages'
+[12.115s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/bin'
+[12.115s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.ps1'
+[12.115s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.dsv'
+[12.116s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.sh'
+[12.116s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.bash'
+[12.116s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.zsh'
+[12.116s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/colcon-core/packages/Jackal-Gazebo)
+[12.117s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(Jackal-Gazebo)
+[12.117s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo' for CMake module files
+[12.118s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo' for CMake config files
+[12.118s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('Jackal-Gazebo', 'cmake_prefix_path')
+[12.118s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/hook/cmake_prefix_path.ps1'
+[12.118s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/hook/cmake_prefix_path.dsv'
+[12.119s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/hook/cmake_prefix_path.sh'
+[12.119s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/lib'
+[12.119s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/bin'
+[12.119s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/lib/pkgconfig/Jackal-Gazebo.pc'
+[12.119s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/lib/python3.12/site-packages'
+[12.119s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/bin'
+[12.119s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.ps1'
+[12.119s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.dsv'
+[12.120s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.sh'
+[12.120s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.bash'
+[12.120s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/Jackal-Gazebo/package.zsh'
+[12.121s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/Jackal-Gazebo/share/colcon-core/packages/Jackal-Gazebo)
+[12.121s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[12.121s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[12.121s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[12.121s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[12.122s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[12.122s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/local_setup.ps1'
+[12.123s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/_local_setup_util_ps1.py'
+[12.123s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/setup.ps1'
+[12.124s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/local_setup.sh'
+[12.125s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/_local_setup_util_sh.py'
+[12.125s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/setup.sh'
+[12.126s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/local_setup.bash'
+[12.126s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/setup.bash'
+[12.127s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/local_setup.zsh'
+[12.127s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/setup.zsh'

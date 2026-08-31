@@ -1,0 +1,117 @@
+[0.017s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_gz -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz
+[0.130s] -- The C compiler identification is AppleClang 21.0.0.21000101
+[0.212s] -- The CXX compiler identification is AppleClang 21.0.0.21000101
+[0.228s] -- Detecting C compiler ABI info
+[0.374s] -- Detecting C compiler ABI info - done
+[0.384s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.384s] -- Detecting C compile features
+[0.384s] -- Detecting C compile features - done
+[0.390s] -- Detecting CXX compiler ABI info
+[0.535s] -- Detecting CXX compiler ABI info - done
+[0.546s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.546s] -- Detecting CXX compile features
+[0.547s] -- Detecting CXX compile features - done
+[0.567s] -- Found ament_cmake: 2.5.6 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ament_cmake/cmake)
+[0.699s] -- Found Python3: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/python3 (found version "3.12.14") found components: Interpreter
+[0.749s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.979s] -- Found ament_lint_auto: 0.17.5 (/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/share/ament_lint_auto/cmake)
+[1.169s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.169s] -- Configured 'flake8' exclude dirs and/or files: 
+[1.173s] -- Added test 'lint_cmake' to check CMake code style
+[1.175s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.184s] -- Added test 'xmllint' to check XML markup files
+[1.187s] -- Configuring done (1.2s)
+[1.203s] -- Generating done (0.0s)
+[1.203s] CMake Warning (unused-cli):
+[1.203s]   Manually-specified variables were not used by the project:
+[1.203s] 
+[1.203s]     CMAKE_EXPORT_COMPILE_COMMANDS
+[1.203s] 
+[1.203s] 
+[1.206s] -- Build files have been written to: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz
+[1.208s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz' returned '0': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake /Users/tarunjaikumar/Desktop/Coral/Jackal-T/src/clearpath_simulator/clearpath_gz -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz
+[1.210s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz -- -j12 -l12
+[1.269s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz' returned '0': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --build /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz -- -j12 -l12
+[1.271s] Invoking command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz
+[1.282s] -- Install configuration: ""
+[1.283s] -- Execute custom install script
+[1.283s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/config/gui.config
+[1.296s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/geotif/orchard_geo.tif
+[1.307s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/geotif/pipeline_geo.tif
+[1.318s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/geotif/solar_farm_geo.tif
+[1.330s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/launch/gz_sim.launch.py
+[1.341s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/launch/robot_spawn.launch.py
+[1.353s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/launch/simulation.launch.py
+[1.365s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/accessories/base_station.dae
+[1.376s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/accessories/base_station.stl
+[1.388s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/accessories/base_station_with_tripod.dae
+[1.399s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/accessories/base_station_with_tripod.stl
+[1.410s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/accessories/wibotic_tr301.dae
+[1.421s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/accessories/wibotic_tr301.stl
+[1.433s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/Bricks01_COL_VAR1_3K.jpg.002.jpg
+[1.445s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/ConcreteWall001_COL_VAR1_3K.jpg.002.jpg
+[1.457s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/GroundClay002_COL_VAR1_3K.jpg.001.jpg
+[1.468s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/InteriorDesignRugStarryNight001_COL_VAR1_3K.jpg.001.jpg
+[1.479s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/MetalCorrodedHeavy001_COL_3K_METALNESS.jpg.002.jpg
+[1.490s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS.jpg.002.jpg
+[1.502s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/MetalSpottyDiscoloration001_COL_3K_METALNESS.jpg.002.jpg
+[1.514s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/Tiles05_COL_VAR1_3K.jpg.001.jpg
+[1.525s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/TilesRectangularMirrorGray001_COL_3K.jpg.001.jpg
+[1.536s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/WoodFlooring044_COL_3K.jpg.001.jpg
+[1.547s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/WoodFlooring061_COL_3K.jpg.001.jpg
+[1.558s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/WoodFlooringMahoganyAfricanSanded001_COL_3K.jpg.001.jpg
+[1.569s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/WoodPlanksWorn33_COL_VAR1_3K.jpg.002.jpg
+[1.581s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/cardboard.jpg
+[1.591s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/concrete_bag.jpg
+[1.603s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/cp_walls.jpg
+[1.614s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/office.dae
+[1.626s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/office_construction.dae
+[1.637s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/office/whiteboard.jpg
+[1.647s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/orchard/Ground.png
+[1.658s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/orchard/GroundForest003_COL_VAR1_3K.jpg.001.jpg
+[1.669s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/orchard/GroundMoss001_COL_1K.jpg.001.jpg
+[1.680s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/orchard/GroundTireTracks001_COL_3K.jpg.001.jpg
+[1.692s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/orchard/RustPlain007_COL_VAR1_3K.jpg.001.jpg
+[1.702s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/orchard/orchard_leaves.dae
+[1.713s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/orchard/orchard_trunks.dae
+[1.724s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/orchard/orchard_world.dae
+[1.736s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/ConcreteWall001_COL_VAR1_3K.jpg
+[1.747s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/ConcreteWall001_COL_VAR1_3K.jpg.001.jpg
+[1.758s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/InspectionBakeLarge.jpg
+[1.770s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/MetalSpottyDiscoloration001_COL_3K_METALNESS.jpg
+[1.781s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/MetalSpottyDiscoloration001_COL_3K_METALNESS.jpg.001.jpg
+[1.793s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/SolarPanelsPolycrystallineTypeBFramedClean001_COL_3K.jpg
+[1.804s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/SolarPanelsPolycrystallineTypeBFramedClean001_COL_3K.jpg.001.jpg
+[1.814s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/WoodPlanksWorn33_COL_VAR1_3K.jpg
+[1.825s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/WoodPlanksWorn33_COL_VAR1_3K.jpg.001.jpg
+[1.841s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/inspection_water.dae
+[1.856s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/pipeline/inspection_world.dae
+[1.868s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/solar_farm/AgriBakeLarge.jpg
+[1.881s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/solar_farm/MetalCorrugatedIronSheet002_METALNESS_3K_METALNESS.jpg
+[1.893s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/solar_farm/SolarPanelsPolycrystallineTypeBFramedClean001_COL_3K.jpg
+[1.905s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/solar_farm/WoodPlanksWorn33_COL_VAR1_3K.jpg
+[1.917s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/solar_farm/WoodPlanksWornRed33_COL_VAR1_3K.jpg
+[1.929s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/solar_farm/WoodPlanksWornWhite33_COL_VAR1_3K.jpg
+[1.941s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/meshes/solar_farm/agriculture_world.dae
+[1.953s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/worlds/construction.sdf
+[1.964s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/worlds/office.sdf
+[1.976s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/worlds/orchard.sdf
+[1.987s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/worlds/pipeline.sdf
+[1.999s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/worlds/solar_farm.sdf
+[2.010s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/worlds/warehouse.sdf
+[2.021s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/ament_index/resource_index/package_run_dependencies/clearpath_gz
+[2.033s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/ament_index/resource_index/parent_prefix_path/clearpath_gz
+[2.043s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/environment/ament_prefix_path.sh
+[2.055s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/environment/ament_prefix_path.dsv
+[2.066s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/environment/path.sh
+[2.077s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/environment/path.dsv
+[2.089s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/local_setup.bash
+[2.103s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/local_setup.sh
+[2.116s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/local_setup.zsh
+[2.128s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/local_setup.dsv
+[2.140s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.dsv
+[2.153s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/ament_index/resource_index/packages/clearpath_gz
+[2.165s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/cmake/clearpath_gzConfig.cmake
+[2.176s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/cmake/clearpath_gzConfig-version.cmake
+[2.188s] -- Symlinking: /Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_gz/share/clearpath_gz/package.xml
+[2.200s] Invoked command in '/Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz' returned '0': AMENT_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz:/Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default PIXI_PROMPT=(Jackal-T) PYTHONPATH=/Users/tarunjaikumar/Desktop/Coral/Jackal-T/install/clearpath_generator_gz/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/tarunjaikumar/Desktop/Coral/Jackal-T/.pixi/envs/default/bin/cmake --install /Users/tarunjaikumar/Desktop/Coral/Jackal-T/build/clearpath_gz
